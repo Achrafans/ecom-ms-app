@@ -14,5 +14,10 @@ spring:
               uri: lb://INVENTORY-SERVICE
               predicates:
                 - Path= /products/**
+            - id: r3
+              #uri: http://localhost:8083
+              uri: lb://BILLING-SERVICE
+              predicates:
+                - Path= /api/bills/**
 
 
